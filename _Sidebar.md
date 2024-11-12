@@ -1,6 +1,6 @@
-The purpose of the project.
-The technologies used.
-The history of the appearance.
-Well-developed topics.
-The database structure.
-The folder structure of the project.
+[The purpose of the project.](https://github.com/alekseiblinov/QuizNetCore/wiki)
+[The history of the appearance.](https://github.com/alekseiblinov/QuizNetCore/wiki/The-history-of-the-appearance.)
+[The technologies used.](https://github.com/alekseiblinov/QuizNetCore/wiki/The-technologies-used.)
+[Well-developed topics.](https://github.com/alekseiblinov/QuizNetCore/wiki/Well%E2%80%90developed-topics.)
+[The database structure.](https://github.com/alekseiblinov/QuizNetCore/wiki/The-database-structure.)
+[The folder structure of the project.](https://github.com/alekseiblinov/QuizNetCore/wiki/The-folder-structure-of-the-project.)
